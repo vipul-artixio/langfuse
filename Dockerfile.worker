@@ -1,0 +1,6 @@
+# Langfuse background worker (ingestion, batch export, media processing), for the
+# Devtron build pipeline. See Dockerfile (web) for why this just pins a version.
+ARG LANGFUSE_VERSION=3.202.1
+FROM docker.io/langfuse/langfuse-worker:${LANGFUSE_VERSION}
+
+EXPOSE 3030
